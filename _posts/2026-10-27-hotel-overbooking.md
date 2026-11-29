@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Cancellation Forecasting & Smart Overbooking For Hotels Using Machine Learning
-image: "/posts/hotel-overbooking-title-img.png"
+image: "/posts/hotel-overbooking-title-img2.png"
 tags: [Cancellation Forecasting, LightGBM, Overbooking Optimisation, Python]
 ---
 
